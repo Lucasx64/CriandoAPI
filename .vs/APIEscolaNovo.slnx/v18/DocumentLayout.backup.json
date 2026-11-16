@@ -1,0 +1,122 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\84289112587\\source\\repos\\APIEscolaNovo\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{499B6D31-D760-4E2F-B3E8-6EEE722D561E}|APIEscolaNovo\\APIEscolaNovo.csproj|c:\\users\\84289112587\\source\\repos\\apiescolanovo\\apiescolanovo\\controllers\\cursocontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{499B6D31-D760-4E2F-B3E8-6EEE722D561E}|APIEscolaNovo\\APIEscolaNovo.csproj|solutionrelative:apiescolanovo\\controllers\\cursocontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{499B6D31-D760-4E2F-B3E8-6EEE722D561E}|APIEscolaNovo\\APIEscolaNovo.csproj|c:\\users\\84289112587\\source\\repos\\apiescolanovo\\apiescolanovo\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{499B6D31-D760-4E2F-B3E8-6EEE722D561E}|APIEscolaNovo\\APIEscolaNovo.csproj|solutionrelative:apiescolanovo\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{499B6D31-D760-4E2F-B3E8-6EEE722D561E}|APIEscolaNovo\\APIEscolaNovo.csproj|c:\\users\\84289112587\\source\\repos\\apiescolanovo\\apiescolanovo\\repository\\cursorepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{499B6D31-D760-4E2F-B3E8-6EEE722D561E}|APIEscolaNovo\\APIEscolaNovo.csproj|solutionrelative:apiescolanovo\\repository\\cursorepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{499B6D31-D760-4E2F-B3E8-6EEE722D561E}|APIEscolaNovo\\APIEscolaNovo.csproj|c:\\users\\84289112587\\source\\repos\\apiescolanovo\\apiescolanovo\\contexts\\escolacontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{499B6D31-D760-4E2F-B3E8-6EEE722D561E}|APIEscolaNovo\\APIEscolaNovo.csproj|solutionrelative:apiescolanovo\\contexts\\escolacontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{499B6D31-D760-4E2F-B3E8-6EEE722D561E}|APIEscolaNovo\\APIEscolaNovo.csproj|c:\\users\\84289112587\\source\\repos\\apiescolanovo\\apiescolanovo\\interfaces\\icursorepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{499B6D31-D760-4E2F-B3E8-6EEE722D561E}|APIEscolaNovo\\APIEscolaNovo.csproj|solutionrelative:apiescolanovo\\interfaces\\icursorepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{499B6D31-D760-4E2F-B3E8-6EEE722D561E}|APIEscolaNovo\\APIEscolaNovo.csproj|c:\\users\\84289112587\\source\\repos\\apiescolanovo\\apiescolanovo\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{499B6D31-D760-4E2F-B3E8-6EEE722D561E}|APIEscolaNovo\\APIEscolaNovo.csproj|solutionrelative:apiescolanovo\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "CursoController.cs",
+              "DocumentMoniker": "C:\\Users\\84289112587\\source\\repos\\APIEscolaNovo\\APIEscolaNovo\\Controllers\\CursoController.cs",
+              "RelativeDocumentMoniker": "APIEscolaNovo\\Controllers\\CursoController.cs",
+              "ToolTip": "C:\\Users\\84289112587\\source\\repos\\APIEscolaNovo\\APIEscolaNovo\\Controllers\\CursoController.cs",
+              "RelativeToolTip": "APIEscolaNovo\\Controllers\\CursoController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAAQAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-14T00:45:17.447Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "EscolaContext.cs",
+              "DocumentMoniker": "C:\\Users\\84289112587\\source\\repos\\APIEscolaNovo\\APIEscolaNovo\\Contexts\\EscolaContext.cs",
+              "RelativeDocumentMoniker": "APIEscolaNovo\\Contexts\\EscolaContext.cs",
+              "ToolTip": "C:\\Users\\84289112587\\source\\repos\\APIEscolaNovo\\APIEscolaNovo\\Contexts\\EscolaContext.cs",
+              "RelativeToolTip": "APIEscolaNovo\\Contexts\\EscolaContext.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-14T00:40:39.979Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "CursoRepository.cs",
+              "DocumentMoniker": "C:\\Users\\84289112587\\source\\repos\\APIEscolaNovo\\APIEscolaNovo\\Repository\\CursoRepository.cs",
+              "RelativeDocumentMoniker": "APIEscolaNovo\\Repository\\CursoRepository.cs",
+              "ToolTip": "C:\\Users\\84289112587\\source\\repos\\APIEscolaNovo\\APIEscolaNovo\\Repository\\CursoRepository.cs",
+              "RelativeToolTip": "APIEscolaNovo\\Repository\\CursoRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAdAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-14T00:30:34.283Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "ICursoRepository.cs",
+              "DocumentMoniker": "C:\\Users\\84289112587\\source\\repos\\APIEscolaNovo\\APIEscolaNovo\\Interfaces\\ICursoRepository.cs",
+              "RelativeDocumentMoniker": "APIEscolaNovo\\Interfaces\\ICursoRepository.cs",
+              "ToolTip": "C:\\Users\\84289112587\\source\\repos\\APIEscolaNovo\\APIEscolaNovo\\Interfaces\\ICursoRepository.cs",
+              "RelativeToolTip": "APIEscolaNovo\\Interfaces\\ICursoRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAIAAAASAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-14T00:28:20.244Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\84289112587\\source\\repos\\APIEscolaNovo\\APIEscolaNovo\\Program.cs",
+              "RelativeDocumentMoniker": "APIEscolaNovo\\Program.cs",
+              "ToolTip": "C:\\Users\\84289112587\\source\\repos\\APIEscolaNovo\\APIEscolaNovo\\Program.cs",
+              "RelativeToolTip": "APIEscolaNovo\\Program.cs",
+              "ViewState": "AgIAAAkAAAAAAAAAAAAAABoAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-14T00:25:25.935Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "C:\\Users\\84289112587\\source\\repos\\APIEscolaNovo\\APIEscolaNovo\\appsettings.json",
+              "RelativeDocumentMoniker": "APIEscolaNovo\\appsettings.json",
+              "ToolTip": "C:\\Users\\84289112587\\source\\repos\\APIEscolaNovo\\APIEscolaNovo\\appsettings.json",
+              "RelativeToolTip": "APIEscolaNovo\\appsettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAADAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2026-11-14T00:18:29.137Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
