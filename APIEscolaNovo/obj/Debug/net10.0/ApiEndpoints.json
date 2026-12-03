@@ -10,21 +10,19 @@
     "ReturnTypes": []
   },
   {
-    "ContainingType": "Program\u002B\u003C\u003Ec",
-    "Method": "\u003C\u003CMain\u003E$\u003Eb__0_1",
-    "RelativePath": "api/cursos",
-    "HttpMethod": "GET",
-    "IsController": false,
+    "ContainingType": "APIEscolaNovo.Controllers.LoginController",
+    "Method": "LoginUsuario",
+    "RelativePath": "api/Login",
+    "HttpMethod": "POST",
+    "IsController": true,
     "Order": 0,
-    "Parameters": [],
-    "ReturnTypes": [
+    "Parameters": [
       {
-        "Type": "System.Collections.Generic.List\u00601[[APIEscolaNovo.Models.Curso, APIEscolaNovo, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]",
-        "MediaTypes": [
-          "application/json"
-        ],
-        "StatusCode": 200
+        "Name": "login",
+        "Type": "APIEscolaNovo.DTO.Login",
+        "IsRequired": true
       }
-    ]
+    ],
+    "ReturnTypes": []
   }
 ]
